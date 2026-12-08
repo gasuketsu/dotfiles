@@ -1,3 +1,4 @@
 [tools]
 "biome" = "latest"
+neovim = "latest"
 "opencode" = "latest"

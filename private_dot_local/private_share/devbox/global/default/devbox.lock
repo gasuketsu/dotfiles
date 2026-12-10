@@ -367,55 +367,55 @@
       }
     },
     "fastfetch@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#fastfetch",
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#fastfetch",
       "source": "devbox-search",
-      "version": "2.71.0",
+      "version": "2.72.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/y5djvk4lnn12vjd77i9bn72g6y072cq4-fastfetch-2.71.0",
+              "path": "/nix/store/71w73dxr3fdfb6s3c8lqaj1gm7xdsmly-fastfetch-2.72.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/bghr6a6wq1wc8hxccgi33acrxjdvjpc4-fastfetch-2.71.0-man",
+              "path": "/nix/store/cqvmxasi73rk0xv9qs1xg694vyqbz14q-fastfetch-2.72.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/y5djvk4lnn12vjd77i9bn72g6y072cq4-fastfetch-2.71.0"
+          "store_path": "/nix/store/71w73dxr3fdfb6s3c8lqaj1gm7xdsmly-fastfetch-2.72.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/dq4k2x2i226a5fgpl3jwg1by1x1vqzp6-fastfetch-2.71.0",
+              "path": "/nix/store/x76ysiiilzbhd9d6ky49p2y209yllq9k-fastfetch-2.72.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/ix411cpcdn7v1nkcd84i9098a49a5321-fastfetch-2.71.0-man",
+              "path": "/nix/store/f160jgqqhdhqymjlgg3nibnb3ff6ghgq-fastfetch-2.72.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/dq4k2x2i226a5fgpl3jwg1by1x1vqzp6-fastfetch-2.71.0"
+          "store_path": "/nix/store/x76ysiiilzbhd9d6ky49p2y209yllq9k-fastfetch-2.72.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1gxrik1n3kdp24rhxx6zz0vs9zgcn4lr-fastfetch-2.71.0",
+              "path": "/nix/store/vdsna9xdlz9kx39imdcc0m8iff695b5k-fastfetch-2.72.0",
               "default": true
             },
             {
               "name": "man",
-              "path": "/nix/store/yj4qjzdw7qxbn4dyylgbyvxpswfz1dr2-fastfetch-2.71.0-man",
+              "path": "/nix/store/di3n4gljnzw95nwi8mwsqf9i54bwq8dy-fastfetch-2.72.0-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1gxrik1n3kdp24rhxx6zz0vs9zgcn4lr-fastfetch-2.71.0"
+          "store_path": "/nix/store/vdsna9xdlz9kx39imdcc0m8iff695b5k-fastfetch-2.72.0"
         }
       }
     },
@@ -549,8 +549,8 @@
       }
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-12-03T14:10:04Z",
-      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18?lastModified=1796307004"
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a?lastModified=1796739320"
     },
     "go@latest": {
       "last_modified": "2026-12-01T01:59:09Z",
@@ -693,8 +693,8 @@
       }
     },
     "hunk@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#hunk",
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#hunk",
       "source": "devbox-search",
       "version": "0.25.0",
       "systems": {
@@ -702,31 +702,31 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3xyarl28727x9aar2iafzxpwwdji8agb-hunk-0.25.0",
+              "path": "/nix/store/bdjdh68m5g86dxzs768vgp02nb4i6f6c-hunk-0.25.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/3xyarl28727x9aar2iafzxpwwdji8agb-hunk-0.25.0"
+          "store_path": "/nix/store/bdjdh68m5g86dxzs768vgp02nb4i6f6c-hunk-0.25.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2qxixpkkrilgs5ghhhax0ayjg5sc8a2s-hunk-0.25.0",
+              "path": "/nix/store/3rq7rbnzhpcp0k3h2kk7slc5yg3k6k4q-hunk-0.25.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/2qxixpkkrilgs5ghhhax0ayjg5sc8a2s-hunk-0.25.0"
+          "store_path": "/nix/store/3rq7rbnzhpcp0k3h2kk7slc5yg3k6k4q-hunk-0.25.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zaj75a62imbjgkcj8w0hmksqqz7ln8h0-hunk-0.25.0",
+              "path": "/nix/store/zfvygb8vdz9240mra7qs2473px8693fq-hunk-0.25.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/zaj75a62imbjgkcj8w0hmksqqz7ln8h0-hunk-0.25.0"
+          "store_path": "/nix/store/zfvygb8vdz9240mra7qs2473px8693fq-hunk-0.25.0"
         }
       }
     },
@@ -868,52 +868,52 @@
       }
     },
     "jujutsu@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#jujutsu",
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#jujutsu",
       "source": "devbox-search",
-      "version": "0.47.1",
+      "version": "0.48.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/klr9b3mvgp1dbi1p639jf94c968vngqc-jujutsu-0.47.1",
+              "path": "/nix/store/r2wi3qlqcw03qbcw8wfvmz2xnbyzyalp-jujutsu-0.48.0",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/54g1wgzv1cd6xh107f3pg5knsg562ysf-jujutsu-0.47.1-doc"
+              "path": "/nix/store/8rmfn6nw55rps9s2pcqh68jxdvzqw106-jujutsu-0.48.0-doc"
             }
           ],
-          "store_path": "/nix/store/klr9b3mvgp1dbi1p639jf94c968vngqc-jujutsu-0.47.1"
+          "store_path": "/nix/store/r2wi3qlqcw03qbcw8wfvmz2xnbyzyalp-jujutsu-0.48.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vlb9x24sw3yhkn9mf0hr7ks5krs6zmhn-jujutsu-0.47.1",
+              "path": "/nix/store/maq8i4bz328h40mmdhassbvgbmbzp7vp-jujutsu-0.48.0",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/55wl51n1jmfjm8srkhr61sj8y2lvfnji-jujutsu-0.47.1-doc"
+              "path": "/nix/store/d0vas3a62dkyqkhy1kswnhnms4zg64gz-jujutsu-0.48.0-doc"
             }
           ],
-          "store_path": "/nix/store/vlb9x24sw3yhkn9mf0hr7ks5krs6zmhn-jujutsu-0.47.1"
+          "store_path": "/nix/store/maq8i4bz328h40mmdhassbvgbmbzp7vp-jujutsu-0.48.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/n82hwlf4zih381xh2imj10b56jf8b6ry-jujutsu-0.47.1",
+              "path": "/nix/store/0fms74jfw10q1y0r2w1gyzc3cqwvvv8h-jujutsu-0.48.0",
               "default": true
             },
             {
               "name": "doc",
-              "path": "/nix/store/5kpakhi729q7vxyrp2dvp1c236xsvy9r-jujutsu-0.47.1-doc"
+              "path": "/nix/store/ishlrrxmnrz17g8wkbg4yv4dmr4fymvl-jujutsu-0.48.0-doc"
             }
           ],
-          "store_path": "/nix/store/n82hwlf4zih381xh2imj10b56jf8b6ry-jujutsu-0.47.1"
+          "store_path": "/nix/store/0fms74jfw10q1y0r2w1gyzc3cqwvvv8h-jujutsu-0.48.0"
         }
       }
     },
@@ -1542,50 +1542,40 @@
       }
     },
     "zoxide@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#zoxide",
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#zoxide",
       "source": "devbox-search",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/0kb4730l3swrckmbdllslp6niqwhfqk2-zoxide-0.10.0",
+              "path": "/nix/store/fs25381zh4sxfgrz6bvc2jwcmrymz2wb-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/0kb4730l3swrckmbdllslp6niqwhfqk2-zoxide-0.10.0"
+          "store_path": "/nix/store/fs25381zh4sxfgrz6bvc2jwcmrymz2wb-zoxide-0.11.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/dw5qly25mibfxgfyyia9y02n0aly6aqg-zoxide-0.10.0",
+              "path": "/nix/store/1khc5x5npibyxylj8dkywwgvlbh1rzpl-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/dw5qly25mibfxgfyyia9y02n0aly6aqg-zoxide-0.10.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/2bhs76rjz9a6j99vqbsi44s0j51fd48x-zoxide-0.10.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/2bhs76rjz9a6j99vqbsi44s0j51fd48x-zoxide-0.10.0"
+          "store_path": "/nix/store/1khc5x5npibyxylj8dkywwgvlbh1rzpl-zoxide-0.11.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/blwp4j36dxvxp1jiinamjvkrm2aca87b-zoxide-0.10.0",
+              "path": "/nix/store/a4k65xfj345pa2dipgddijdpcbm6s8y2-zoxide-0.11.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/blwp4j36dxvxp1jiinamjvkrm2aca87b-zoxide-0.10.0"
+          "store_path": "/nix/store/a4k65xfj345pa2dipgddijdpcbm6s8y2-zoxide-0.11.0"
         }
       }
     }

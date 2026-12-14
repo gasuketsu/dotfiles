@@ -5,8 +5,8 @@
     "bat@latest",
     "bottom@latest",
     "broot@latest",
-    "clang-tools@latest",
     "chafa@latest",
+    "clang-tools@latest",
     "conan@latest",
     "direnv@latest",
     "fastfetch@latest",
@@ -14,12 +14,11 @@
     "fzf@latest",
     "ghq@latest",
     "go@latest",
-    "herdr@latest",
     "httpie@latest",
     "hunk@latest",
     "jless@latest",
-    "jujutsu@latest",
     "jq@latest",
+    "jujutsu@latest",
     "lazygit@latest",
     "ninja@latest",
     "nodejs@26",
@@ -34,6 +33,7 @@
     "tree-sitter@latest",
     "uv@latest",
     "yamlfmt@latest",
+    "zellij@latest",
     "zoxide@latest"
   ]
 }

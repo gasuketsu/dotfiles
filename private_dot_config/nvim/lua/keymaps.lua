@@ -54,7 +54,6 @@ vim.keymap.set("n", "<leader>fG", "<cmd>Telescope live_grep<cr>", { desc = "Live
 vim.keymap.set("n", "<leader>fh", "<cmd>Telescope help_tags<cr>", { desc = "Help tags" })
 vim.keymap.set("n", "<leader>fn", notify.show_history, { desc = "Noice message history" })
 vim.keymap.set("n", "<leader>fp", "<cmd>Telescope project<cr>", { desc = "Project" })
-vim.keymap.set("n", "<leader>fr", "<cmd>Telescope ghq<cr>", { desc = "ghq repository" })
 vim.keymap.set("n", "<leader>fs", "<cmd>Telescope aerial<cr>", { desc = "Symbol in this buffer" })
 vim.keymap.set("n", "<leader>fv", vcs_picker, { desc = "VCS managed files" })
 vim.keymap.set("n", "<leader>fw", function()
